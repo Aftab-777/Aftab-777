@@ -17,6 +17,10 @@ Power BI · SQL · DAX · Python · Power Apps · Power Automate · SharePoint �
 
 ### Featured projects
 
+**[Service Request Intake on Power Platform](https://github.com/Aftab-777/power-platform-request-intake)** — A Power Platform solution design for replacing email-based IT and facilities requests: SharePoint schema and setup script, Power Fx app formulas, three Power Automate flow specifications with approvals, and tested KPI reporting on 84 fictional requests. Includes a clickable web preview; the app and flows have not yet been built in a Microsoft 365 tenant.
+
+[Try the clickable preview](https://aftab-777.github.io/power-platform-request-intake/) · [Read the project walkthrough](https://github.com/Aftab-777/power-platform-request-intake/blob/main/docs/PROJECT_WALKTHROUGH.md)
+
 **[Operations Request Tracker and Reporting](https://github.com/Aftab-777/digital-service-issue-tracking-reporting)** — My portfolio project using 36 fictional requests, an Excel tracker, data-quality checks, and manager status and decision reports.
 
 **[Calgary 311 Service Operations](https://github.com/Aftab-777/calgary-311-service-operations)** — An interactive public-data dashboard backed by a reproducible Python and SQL analysis of 385,723 service requests. Includes documented data-quality checks and clear limits on interpreting open workload.
